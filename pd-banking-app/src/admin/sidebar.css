@@ -1,0 +1,95 @@
+/* src/css/admin/AdminSidebar.css */
+
+.sidebar-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #020202;
+  border-right: 1px solid #ddd;
+}
+
+.toggle-btn {
+  background: none;
+ color: #fff;
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+  transition: all 0.3s ease;
+}
+
+.toggle-btn svg,
+.toggle-btn span {
+  font-size: 20px;
+   
+}
+
+.menu-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex-grow: 1;
+  overflow-y: auto;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+  text-decoration: none;
+  color: #fff;
+  transition: background-color 0.2s ease;
+}
+
+.menu-item:hover {
+  background-color: #9978fd;
+}
+
+.menu-item.active {
+  color: #007bff;
+  background-color: #e6f0ff;
+}
+
+.icon {
+  margin-right: 10px;
+  display: flex;
+  
+  align-items: center;
+}
+
+.dropdown-header {
+  cursor: pointer !important;
+  padding: 10px 15px !important;
+  display: flex !important; 
+  align-items: center !important;
+  user-select: none !important;
+  color: #fff !important;
+}
+
+.dropdown-header:hover {
+  background-color: #9978fd;
+}
+
+.dropdown-icon {
+  margin-left: auto;
+}
+
+.submenu {
+  padding-left: 35px;
+  padding-top: 5px;
+}
+
+.submenu-item {
+  display: block;
+  padding: 5px 0;
+  text-decoration: none;
+  color: #fff;
+  transition: color 0.2s ease;
+}
+
+.submenu-item.active {
+  color: #007bff;
+  }
+
+.submenu-item:hover {
+  color: #007bff;
+}

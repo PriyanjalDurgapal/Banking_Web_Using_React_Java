@@ -1,0 +1,267 @@
+/* Two-section layout */
+.banking-container {
+  display: flex;
+  height: 100vh;
+
+  color: #333;
+  font-family: "Poppins", sans-serif;
+  justify-content: space-around;
+  align-items: center;
+  gap: 30px;
+  padding: 20px;
+}
+
+/* Left section */
+.send-money-wrapper {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.send-money-card {
+  background: #fff;
+  padding: 35px 40px;
+  border-radius: 20px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+  width: 380px;
+  text-align: center;
+}
+
+.send-title {
+  font-size: 1.8rem;
+  color: #333;
+  font-weight: 600;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.send-title .icon {
+  margin-right: 10px;
+  color: #007bff;
+}
+
+.input-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.input-group label {
+  font-weight: 500;
+  color: #555;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1.5px solid #ccc;
+  transition: 0.3s;
+  font-size: 1rem;
+}
+
+.input-group input:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 6px rgba(0, 123, 255, 0.4);
+}
+
+.transfer-btn {
+  width: 100%;
+  background: linear-gradient(45deg, #007bff, #6610f2);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.transfer-btn:hover {
+  background: linear-gradient(45deg, #0062cc, #520dc2);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.transfer-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.spin {
+  animation: spin 1s linear infinite;
+  margin-right: 6px;
+}
+
+@keyframes spin {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Status messages */
+.status-message {
+  margin-top: 20px;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.status-message.success {
+  background: rgba(46, 204, 113, 0.15);
+  color: #27ae60;
+}
+
+.status-message.error {
+  background: rgba(231, 76, 60, 0.15);
+  color: #e74c3c;
+}
+
+.status-message.warning {
+  background: rgba(241, 196, 15, 0.15);
+  color: #f1c40f;
+}
+
+/* Right section */
+.right-panel {
+  flex: 1;
+  background: #fff;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+  text-align: center;
+}
+
+.panel-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 25px;
+  justify-items: center;
+}
+
+.service-card {
+  background: linear-gradient(135deg, #007bff15, #6610f215);
+  border-radius: 15px;
+  padding: 25px 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+.service-card:hover {
+  background: linear-gradient(135deg, #007bff, #6610f2);
+  color: white;
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+.service-icon {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #007bff;
+}
+
+.service-card:hover .service-icon {
+  color: white;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .banking-container {
+    flex-direction: column;
+    height: auto;
+  }
+  .right-panel, .send-money-wrapper {
+    width: 100%;
+  }
+}
+.recharge-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.recharge-form {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  width: 400px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.recharge-form h3 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.recharge-form input,
+.recharge-form select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.modal-actions button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  background: #3498db;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.modal-actions .cancel-btn {
+  background: #ccc;
+  color: #000;
+}
+
+.modal-actions button:hover {
+  opacity: 0.9;
+}
+
+.spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  100% {
+    transform: rotate(360deg);
+  }
+}

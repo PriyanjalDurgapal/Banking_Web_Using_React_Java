@@ -1,0 +1,269 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color:#363a58 !important;
+  
+
+  overflow: hidden;
+   }  
+.parents{
+  background-color:#363a58 !important;
+}
+
+
+#help{
+    background-color: #24A0ED;
+    padding: 13px;
+    border-radius: 10px 3px;
+    font-size: 1rem;
+}
+#help:hover{
+    background-color: #ffffff;
+    
+}
+
+
+.login-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  /* min-height: 100vh;
+  height: 100%; */
+  padding: 2rem;
+  position: relative;
+  overflow: hidden;
+  background-color:#363a58 !important;
+  margin-top: -4rem;
+ 
+}
+
+/* Decorative background shape (optional) */
+.decorative-shape {
+  position: absolute;
+  top: -50px;
+  left: -60px;
+  width: 250px;
+  height: 250px;
+  background: radial-gradient(circle, #009dff 0%, #2b2f4a 80%);
+  border-radius: 50%;
+  opacity: 0.2;
+  z-index: 0;
+}
+
+/* LOGO AND TEXT ABOVE THE FORM */
+.form-header {
+  text-align: center;
+  /* margin-bottom: 2rem; */
+  z-index: 1;
+}
+
+.form-logo {
+  width: 60px;
+  margin-top: 4rem;
+  /* margin-bottom: 10px; */
+  border-radius: 10px;
+}
+
+.form-logo:hover{
+     box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+.form-subtitle {
+  font-size: 1rem;
+  color: #a8abc2;
+}
+
+/* LOGIN CARD */
+.form-container {
+  background: #363a58;
+  padding:50px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+  width: 100%;
+  max-width: 800px;
+  
+  color: #ffffff;
+  text-align: center;
+  z-index: 1;
+}
+
+/* HEADING */
+.form-container h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  color: #ffffff;
+}
+
+/* TOGGLE BUTTONS */
+.form-toggle {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+}
+
+.form-toggle button {
+  flex: 1;
+  padding: 0.75rem;
+  margin: 0 0.25rem;
+  background: transparent;
+  border: 1px solid #7f85a3;
+  color: #cfd2e3;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.form-toggle button.active,
+.form-toggle button:hover {
+  background: #00e0ff;
+  color: #121526;
+  font-weight: 600;
+  border-color: transparent;
+}
+
+/* FORM GROUPS */
+.form-group {
+  margin-bottom: 1.5rem;
+  text-align: left;
+  position: relative;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.4rem;
+  color: #cfd2e3;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 0.75rem 0;
+  border: none;
+  border-bottom: 2px solid #4f5370;
+  background-color: transparent;
+  color: #ffffff;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-bottom: 2px solid #00e0ff;
+}
+
+/* Show/hide password eye icon */
+.password-wrapper {
+  position: relative;
+}
+
+.password-wrapper input {
+  padding-right: 2.5rem;
+}
+
+.password-wrapper span {
+  position: absolute;
+  right: 0.5rem;
+  top: 55%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #cfd2e3;
+  font-size: 1.1rem;
+}
+
+/* SUBMIT BUTTON */
+button[type="submit"],
+button.submit-btn {
+  display: inline-block;
+  width: 100%;
+  padding: 0.9rem;
+  border: none;
+  border-radius: 8px;
+  background: #00e0ff;
+  color: #121526;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button[type="submit"]:hover {
+  background: #1cf6ff;
+}
+
+button:disabled {
+  background: #7bcad4;
+  cursor: not-allowed;
+}
+
+/* LINKS */
+.form-container a {
+  display: inline-block;
+  margin-top: 1rem;
+  font-size: 0.85rem;
+  color: #cfd2e3;
+  text-decoration: underline;
+}
+
+/* INPUT FEEDBACK */
+.input-feedback {
+  font-size: 0.8rem;
+  margin-top: 0.25rem;
+}
+
+.input-feedback.success {
+  color: #00e0ff;
+}
+
+.input-feedback.error {
+  color: #ff6b6b;
+}
+
+/* FOOTER / BOTTOM LINKS */
+.footer-links {
+  margin-top: 1.5rem;
+  font-size: 0.8rem;
+  color: #a8abc2;
+  text-align: center;
+}
+
+.footer-links a {
+  color: #a8abc2;
+  margin: 0 0.5rem;
+  text-decoration: underline;
+}
+
+/* OPTIONAL: Floating buttons for Help/Account */
+
+
+
+.forgetpass{
+    margin-top: 2rem;
+}
+.terms{
+    margin-top: 5rem;
+}
+
+.floating-help {
+  position: fixed;
+  top: 90%;
+  right: 1.5rem
+}
+.floating-help #help:hover {
+  background-color: yellowgreen;
+}
+#otp{
+      width: 100%;
+  padding: 0.9rem;
+  border: none;
+  border-radius: 8px;
+  background: #00e0ff;
+  color: #121526;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+

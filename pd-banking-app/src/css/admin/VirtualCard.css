@@ -1,0 +1,114 @@
+/* Modal content centering */
+.virtual-card-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+  background: transparent;
+  position: relative;
+  padding: 20px;
+}
+
+/* Close button */
+.close-button {
+  position: absolute;
+  top: -20px;
+  right: -20px;
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  font-size: 1.4rem;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  transition: 0.2s;
+  z-index: 10;
+}
+
+.close-button:hover {
+  background: #ff1a1a;
+  transform: scale(1.1);
+}
+
+/* Container box around the card */
+.virtual-card-box {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card styling (same as before) */
+.virtual-card {
+  width: 350px;
+  height: 200px;
+  border-radius: 16px;
+  background: linear-gradient(to right, #1f1f1f, #2e2e2e);
+  color: white;
+  padding: 20px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  font-family: "Arial", sans-serif;
+  position: relative;
+  overflow: hidden;
+}
+
+.card-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.chip-logo {
+ 
+  height: 28px;
+}
+
+.contactless-icon {
+  font-size: 20px;
+}
+
+.card-number {
+  margin-top: 24px;
+  font-size: 20px;
+  letter-spacing: 2px;
+  font-family: "Courier New", monospace;
+  word-spacing: 8px;
+}
+
+.card-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-top: 20px;
+}
+
+.card-info label {
+  font-size: 10px;
+  color: #aaa;
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 2px;
+}
+
+.card-info p {
+  font-weight: bold;
+  margin: 0;
+  font-size: 14px;
+}
+
+.card-logos {
+  position: absolute;
+  bottom: 16px;
+  right: 16px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.brand-logo {
+  height: 24px;
+  width: auto;
+  object-fit: contain;
+}
